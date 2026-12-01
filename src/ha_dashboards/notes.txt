@@ -1,0 +1,5 @@
+TODO:
+- Organize smart devices: Ring, Nest Thermostats, etc... by floor. 
+- Determine how to fully customize and/or develop custom dashboard widgets
+- Apply a custom weather widget
+- Explore RainBird irrigation system integration
