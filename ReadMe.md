@@ -1,8 +1,8 @@
 # Home Automation Repository
 
-This repository stores home projects that uses a raspberry pi as a home server to help operate different utilities around the house. [Home Assistant OS](https://www.home-assistant.io/installation/raspberrypi/) is installed to the Pi and it is connected via ethernet so that all projects can be managed at [homeassistant.local](http://homeassistant.local/).
+This repository stores home projects that use a Raspberry Pi as a home server to operate different utilities around the house. [Home Assistant OS](https://www.home-assistant.io/installation/raspberrypi/) is installed to the Pi and is connected via ethernet so all projects can be managed at [homeassistant.local](http://homeassistant.local/).
 
-The motorized shades project sets up a Cloudflare Tunnel so that Home Assistant can be used remotely (e.g. you can access it on your phone when you are not home) at [ha.dumbtheranos.com](https://ha.dumbtheranos.com)
+The motorized shades project sets up a Cloudflare Tunnel that enables Home Assistant to be used remotely (e.g. you can login from your phone when you are not home) at [ha.dumbtheranos.com](https://ha.dumbtheranos.com)
 
 ## Raspberry Pi Configuration
 
@@ -22,6 +22,5 @@ This project requires a 2.4 GHz Wi-Fi frequency with DHCP Server active. My netw
 
 - Check Frequencies: [AT&T gateway configuration page](http://192.168.1.254/cgi-bin/home.ha)
 - Manage Devices: [IP Allocation](http://192.168.1.254/cgi-bin/ipalloc.ha)
-
 
 <img src='pictures/hardware/router.png' alt='RouterPi' width='200'>
