@@ -1,0 +1,17 @@
+*.db
+*.db-shm
+*.db-wal
+*.log
+*.log.*
+secrets.yaml
+.storage/
+.cloud/
+.google.token
+tts/
+deps/
+__pycache__/
+SERVICE_ACCOUNT.json
+home-assistant_v2.db-shm
+home-assistant_v2.db-wal
+home-assistant.log.fault
+home-assistant_v2.db
