@@ -8,9 +8,9 @@ frontend:
         primary-color: "#056f4a"
         accent-color: "#221f20"
 
-automation: !include automations.yaml
-script: !include scripts.yaml
-scene: !include scenes.yaml
+automation: !include src/automations.yaml
+script: !include src/scripts.yaml
+scene: !include src/scenes.yaml
 
 google_assistant:
   project_id: chestnut-st
