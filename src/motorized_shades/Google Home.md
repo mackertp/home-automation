@@ -41,7 +41,7 @@ Inside Home Assistant, install the File Editor application then open the Web UI:
 
 <img src='./software/file_editor.png' alt='File Editor' width='600'>
 
-In File Editor open the file named "configuration.yml" and add the following lines of text:
+In File Editor open the file named "configuration.yaml" and add the following lines of text:
 
 ``` yaml
 google_assistant:
@@ -52,7 +52,7 @@ google_assistant:
     - script
 ```
 
-<img src='./software/config.png' alt='configuration.yml' width='600'>
+<img src='./software/config.png' alt='configuration.yaml' width='600'>
 
 Save the file and then upload the previously downloaded json credential file from the Google Console service account as SERVICE_ACCOUNT.json. The json file should be visible in the directory alongside configuration.yaml.
 

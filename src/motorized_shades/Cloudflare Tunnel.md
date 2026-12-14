@@ -4,11 +4,11 @@ This document details the process of registering a domain to Cloudflare, setting
 
 ## Register Domain to Cloudflare
 
-In this example, I have the domain [dumbtheranos.com](https://dumbtheranos.com) purchased because it's hilarious. To get started, you will need to purchase a domain through a registar like Square Space or Go Daddy. Once you have a domain, you can sign up for a Cloudflare account and add the domain:
+In this example, I have the domain [dumbtheranos.com](https://dumbtheranos.com) purchased because it's hilarious. To get started, you will need to purchase a domain through a registrar like Squarespace or GoDaddy. Once you have a domain, you can sign up for a Cloudflare account and add the domain:
 
 <img src='./software/cloudflare_domain.png' alt='Domain List' width='600'>
 
-Cloudflare will give you two nameservers that you will have to configure in your registar's portal (for me, this is Square Space). Once you replace the existing nameservers, Cloudflare will recognize the DNS change and activate the domain.
+Cloudflare will give you two nameservers that you will have to configure in your registrar's portal (for me, this is Squarespace). Once you replace the existing nameservers, Cloudflare will recognize the DNS change and activate the domain.
 
 <img src='./software/ss_cloudflare_ns.png' alt='Name Servers' width='600'>
 
@@ -38,13 +38,13 @@ Return back to Cloudflare's dashboard and from Networks -> Tunnels add a route t
 - Domain: dumbtheranos.com
 - Full Hostname: ha.dumbtheranos.com
 - Service type: HTTP
-- Serive URL: http://homeassistant.local:8123 
+- Service URL: http://homeassistant.local:8123 
 
 <img src='./software/tunnel_route.png' alt='Route' width='600'>
 
 ## Configure Trusted Proxies in Home Assistant
 
-To pull everything together, open Home Assistant and navigate to Settings -> System -> Network. Open the HTTP settings and configure a the trusted proxy range:
+To pull everything together, open Home Assistant and navigate to Settings -> System -> Network. Open the HTTP settings and configure the trusted proxy range:
 
 <img src='./software/trusted_proxy.png' alt='Route' width='600'>
 
