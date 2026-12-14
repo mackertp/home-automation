@@ -1,0 +1,147 @@
+open_living_room_shades:
+  sequence:
+  - action: remote.send_command
+    metadata: {}
+    target:
+      device_id: 2df51d7e90d526a1212e7e473476d7a8
+    data:
+      num_repeats: 1
+      delay_secs: 0.4
+      hold_secs: 0
+      device: Living Room Shades
+      command: Up
+  alias: Open Living Room Shades
+  description: ''
+close_living_room_shades:
+  sequence:
+  - action: remote.send_command
+    metadata: {}
+    target:
+      device_id: 2df51d7e90d526a1212e7e473476d7a8
+    data:
+      num_repeats: 1
+      delay_secs: 0.4
+      hold_secs: 0
+      device: Living Room Shades
+      command: Down
+  alias: Close Living Room Shades
+  description: ''
+stop_living_room_shades:
+  sequence:
+  - action: remote.send_command
+    metadata: {}
+    target:
+      device_id: 2df51d7e90d526a1212e7e473476d7a8
+    data:
+      num_repeats: 1
+      delay_secs: 0.4
+      hold_secs: 0
+      device: Living Room Shades
+      command: Stop
+  alias: Stop Living Room Shades
+  description: ''
+close_sliding_door_shade:
+  sequence:
+  - action: cover.close_cover
+    metadata: {}
+    target:
+      entity_id: cover.back_yard_sliding_door
+      device_id: 670929c9d8db783ccc21bdb920830196
+      area_id: back_yard
+    data: {}
+  alias: Close Sliding Door Shade
+  description: ''
+open_sliding_door_shade:
+  sequence:
+  - action: cover.open_cover
+    metadata: {}
+    target:
+      entity_id: cover.back_yard_sliding_door
+      device_id: 670929c9d8db783ccc21bdb920830196
+      area_id: back_yard
+    data: {}
+  alias: Open Sliding Door Shade
+  description: ''
+stop_sliding_door_shade:
+  sequence:
+  - action: cover.stop_cover
+    metadata: {}
+    target:
+      device_id: 670929c9d8db783ccc21bdb920830196
+      entity_id: cover.back_yard_sliding_door
+      area_id: back_yard
+    data: {}
+  alias: Stop Sliding Door Shade
+  description: ''
+close_all_shades:
+  sequence:
+  - action: cover.close_cover
+    metadata: {}
+    target:
+      device_id: 670929c9d8db783ccc21bdb920830196
+    data: {}
+  - action: script.turn_on
+    metadata: {}
+    target:
+      entity_id: script.close_living_room_shades
+    data: {}
+  alias: Close All Shades
+  description: ''
+open_all_shades:
+  sequence:
+  - action: cover.open_cover
+    metadata: {}
+    target:
+      device_id: 670929c9d8db783ccc21bdb920830196
+    data: {}
+  - action: script.turn_on
+    metadata: {}
+    target:
+      entity_id: script.open_living_room_shades
+    data: {}
+  alias: Open All Shades
+  description: ''
+stop_all_shades:
+  sequence:
+  - action: cover.stop_cover
+    metadata: {}
+    target:
+      device_id: 670929c9d8db783ccc21bdb920830196
+    data: {}
+  - action: script.turn_on
+    metadata: {}
+    target:
+      entity_id: script.stop_living_room_shades
+    data: {}
+  alias: Stop All Shades
+  description: ''
+set_sliding_door_shade_to_50:
+  sequence:
+  - action: cover.set_cover_position
+    metadata: {}
+    target:
+      entity_id: cover.back_yard_sliding_door
+    data:
+      position: 50
+  alias: Set Sliding Door Shade to 50%
+  description: ''
+set_sliding_door_shade_to_25:
+  sequence:
+  - action: cover.set_cover_position
+    metadata: {}
+    target:
+      device_id: 670929c9d8db783ccc21bdb920830196
+    data:
+      position: 25
+  alias: Set Sliding Door Shade to 25%
+  description: ''
+set_sliding_door_shade_to_25_2:
+  sequence:
+  - action: cover.set_cover_position
+    metadata: {}
+    target:
+      device_id: 670929c9d8db783ccc21bdb920830196
+    data:
+      position: 75
+  alias: Set Sliding Door Shade to 25%
+  description: ''
