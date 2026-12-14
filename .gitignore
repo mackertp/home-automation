@@ -11,15 +11,22 @@ tts/
 deps/
 __pycache__/
 SERVICE_ACCOUNT.json
-home-assistant_v2.db-shm
-home-assistant_v2.db-wal
-home-assistant.log.fault
-home-assistant_v2.db
 .venv/
-__pycache__/
 *.py[cod]
 dist/
 *.egg-info/
 .env
 credentials.json
 .jython_cache/
+
+# Home Assistant runtime files. The Pi recreates these.
+.cache/
+.HA_VERSION
+.ha_run.lock
+.hass_configurator_prefs.json
+.shopping_list.json
+image/
+
+# Stock blueprints shipped with Home Assistant.
+blueprints/automation/homeassistant/
+blueprints/script/homeassistant/
